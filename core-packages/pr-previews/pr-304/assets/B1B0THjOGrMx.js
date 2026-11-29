@@ -1,1 +1,0 @@
-import{ci as e}from"./C0ocD0mPVONE.js";var{withContext:t,PropsProvider:n}=e({key:`text`}),r=t(`p`);export{r as t};

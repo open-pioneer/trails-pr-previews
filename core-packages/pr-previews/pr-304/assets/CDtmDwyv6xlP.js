@@ -1,0 +1,1 @@
+import{r as e}from"./QQ38H6s1TpaF.js";import{Si as t,Ti as n}from"./DiXJhOEdkz4f.js";import{t as r}from"./vOGvxCA1X7UM.js";var i=t(),a=(0,e(n(),1).forwardRef)(function(e,t){return(0,i.jsx)(r,{px:`0`,py:`0`,_icon:{fontSize:`1.2em`},ref:t,...e})});a.displayName=`IconButton`;export{a as t};
