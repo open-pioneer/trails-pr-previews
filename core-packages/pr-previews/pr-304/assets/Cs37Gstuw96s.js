@@ -1,0 +1,1 @@
+import{ci as e}from"./C0ocD0mPVONE.js";var{withContext:t,PropsProvider:n}=e({key:`container`}),r=t(`div`);export{r as t};
