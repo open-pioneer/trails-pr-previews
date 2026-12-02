@@ -1,1 +1,0 @@
-import{fi as e}from"./CIlkkiyBFPpE.js";var t=e(`div`);t.displayName=`Box`;export{t};
