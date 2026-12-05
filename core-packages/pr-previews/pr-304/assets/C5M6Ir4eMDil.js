@@ -1,0 +1,1 @@
+import{fi as e}from"./DVrUId9Rly2I.js";var t=e(`div`);t.displayName=`Box`;export{t};
