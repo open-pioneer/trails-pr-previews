@@ -1,0 +1,1 @@
+import"./P2Xu9kJm-Jyv.js";var e=document.getElementById(`build-date`);e.textContent=new Date(0x1a25f30ffb2).toISOString();
