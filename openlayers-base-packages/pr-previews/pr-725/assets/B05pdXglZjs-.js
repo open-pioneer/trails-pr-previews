@@ -1,1 +1,0 @@
-import{Va as e}from"./DCuE7xfECk5M.js";function t(t,n){let{rootEl:r,...i}=n||{};t&&r&&e(r)&&t.scrollIntoView(i)}export{t};
