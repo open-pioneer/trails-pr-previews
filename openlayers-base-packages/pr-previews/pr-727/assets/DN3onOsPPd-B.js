@@ -1,0 +1,1 @@
+import{_s as e}from"./Im-F5B4E_bI9.js";var t=e(`div`,{base:{display:`flex`,alignItems:`center`,justifyContent:`center`},variants:{inline:{true:{display:`inline-flex`}}}});t.displayName=`Center`;export{t};
