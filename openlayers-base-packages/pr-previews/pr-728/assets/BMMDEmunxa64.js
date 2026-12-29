@@ -1,0 +1,1 @@
+import{i}from"./CGguqr29EAK4.js";import{Ds as t,vs as n,ws as r,xs as e}from"./CqbsqrM5VXV3.js";var a=r(),o=i(t(),1).forwardRef(function(i,t){let{align:r,fit:o=`cover`,...s}=i;return a.jsx(n.img,{ref:t,objectFit:o,objectPosition:r,...s,className:e(`chakra-image`,i.className)})});o.displayName=`Image`;export{o as t};

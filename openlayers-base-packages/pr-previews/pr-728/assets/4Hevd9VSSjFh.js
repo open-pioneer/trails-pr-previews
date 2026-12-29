@@ -1,1 +1,0 @@
-import{i}from"./CGguqr29EAK4.js";import{Ds as s,ws as o}from"./wwnRxLYnPEdR.js";import{a,i as e,n,r,t}from"./7L_bqRF2gdct.js";var c=o(),l=i(s(),1).forwardRef(function(i,s){let{icon:o,children:l,inputProps:u,rootRef:d,...f}=i;return c.jsxs(a,{ref:d,...f,children:[c.jsx(n,{ref:s,...u}),c.jsx(t,{children:o||c.jsx(r,{})}),l!=null&&c.jsx(e,{children:l})]})});export{l as t};

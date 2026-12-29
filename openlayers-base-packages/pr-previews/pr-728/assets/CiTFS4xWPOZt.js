@@ -1,0 +1,1 @@
+import{Ea as e,Go as t}from"./CqbsqrM5VXV3.js";var[n,r]=t({name:`RenderStrategyContext`,hookName:`useRenderStrategyContext`,providerName:`<RenderStrategyPropsProvider />`}),i=t=>e()(t,[`lazyMount`,`unmountOnExit`,`hideMode`]);export{i as n,r,n as t};

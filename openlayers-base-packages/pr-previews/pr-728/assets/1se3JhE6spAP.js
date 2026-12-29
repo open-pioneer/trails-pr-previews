@@ -1,0 +1,1 @@
+import{Ha as e}from"./CqbsqrM5VXV3.js";function t(t,n){let{rootEl:r,...i}=n||{};t&&r&&e(r)&&t.scrollIntoView(i)}export{t};
